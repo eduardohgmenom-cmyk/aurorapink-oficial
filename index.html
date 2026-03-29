@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURORA PINK - Creme Clareador</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff;
+color:#222;
+}
+
+/* BARRA SUPERIOR */
+
+.top-bar{
+background:linear-gradient(90deg,#ff2f7d,#ff5fa2);
+color:white;
+text-align:center;
+padding:12px;
+font-weight:600;
+font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+animation:fadeUp 1s ease;
+}
+
+.hero-text{
+flex:1;
+min-width:320px;
+}
+
+.badge{
+background:#ffe3ef;
+color:#ff2f7d;
+padding:8px 18px;
+border-radius:30px;
+display:inline-block;
+font-size:13px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:46px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.pink{
+color:#ff2f7d;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+max-width:500px;
+}
+
+.social-proof{
+margin-top:20px;
+}
+
+.stars{
+color:hsl(338, 100%, 59%);
+font-size:20px;
+}
+
+.clients{
+font-weight:600;
+margin-top:5px;
+color:#444;
+}
+
+.hero-img{
+flex:1;
+text-align:center;
+min-width:300px;
+}
+
+.hero-img img{
+width:100%;
+max-width:420px;
+border-radius:20px;
+box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* BOTÕES */
+
+.buttons{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+background:hsl(338, 100%, 59%);
+color:white;
+padding:18px 38px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+margin:10px 10px 0 0;
+transition:0.3s;
+box-shadow:0 15px 30px rgba(0,200,83,0.3);
+animation:pulse 2s infinite;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+/* PREÇO */
+
+.price-box{
+background:#fff;
+max-width:650px;
+margin:60px auto;
+padding:40px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.old{
+text-decoration:line-through;
+color:#999;
+}
+
+.new{
+font-size:48px;
+color:#ff2f7d;
+font-weight:800;
+margin:10px 0;
+}
+
+/* SEÇÕES */
+
+.section{
+max-width:1100px;
+margin:80px auto;
+padding:0 20px;
+text-align:center;
+}
+
+.section h2{
+color:hsl(338, 100%, 59%);
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.grid img{
+width:100%;
+border-radius:15px;
+box-shadow:0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* BENEFÍCIOS */
+
+.benefits{
+background:#fff0f5;
+padding:50px 30px;
+border-radius:20px;
+}
+
+.benefits ul{
+list-style:none;
+max-width:600px;
+margin:auto;
+}
+
+.benefits li{
+padding:12px 0;
+font-size:18px;
+}
+
+/* DEPOIMENTOS */
+
+.testimonial{
+background:#f8f8f8;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* GARANTIA */
+
+.guarantee{
+background:#e6ffe6;
+padding:50px 20px;
+border-radius:20px;
+font-weight:700;
+color:hsl(338, 100%, 59%);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px 20px;
+margin-top:80px;
+background:#f5f5f5;
+color:#666;
+font-size:14px;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.05);}
+100%{transform:scale(1);}
+}
+
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+.hero h1{
+font-size:34px;
+}
+}
+/* RESULTADOS REAIS */
+
+.resultados-reais{
+background:#f8f9fb;
+padding:80px 20px;
+text-align:center;
+}
+
+.resultados-container{
+max-width:1100px;
+margin:auto;
+}
+
+.resultados-reais h2{
+font-size:28px;
+font-weight:800;
+margin-bottom:10px;
+}
+
+.resultados-reais .sub{
+color:#666;
+margin-bottom:40px;
+}
+
+.resultados-grid{
+display:flex;
+gap:40px;
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.antes-depois img{
+width:100%;
+max-width:420px;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.depoimentos-box{
+max-width:450px;
+}
+
+.depoimento-card{
+background:#fff;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:left;
+}
+
+.depoimento-card .stars{
+color:#ff2f7d;
+margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="top-bar">
+🚚 PAGUE NA ENTREGA OU ATÉ APÓS RECEBER • 🔒 COMPRA 100% SEGURA
+</div>
+<div id="contador-box" style="background:#ff2f7d;;color:#fff;text-align:center;padding:12px;font-weight:600;">
+⏳ Oferta com pagamento na entrega encerra em: 
+<span id="contador" style="color:#ffffff;font-weight:800;"></span>
+</div><script>
+function iniciarContador(duracaoMinutos){
+    const agora = new Date().getTime();
+    const fim = agora + (duracaoMinutos * 60 * 1000);
+
+    const intervalo = setInterval(function(){
+        const tempoAtual = new Date().getTime();
+        const distancia = fim - tempoAtual;
+
+        if(distancia <= 0){
+            clearInterval(intervalo);
+            document.getElementById("contador").innerHTML = "Encerrada";
+            return;
+        }
+
+        const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+        const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+        document.getElementById("contador").innerHTML =
+            horas + "h " + minutos + "m " + segundos + "s ";
+    }, 1000);
+}
+
+// Duração do contador (ex: 30 minutos)
+iniciarContador(30);
+</script>
+<section class="hero">
+
+<div class="hero-text">
+
+<div class="badge">✨ MAIS DE 12.000 CLIENTES SATISFEITAS</div>
+
+<h1>
+ELIMINE MANCHAS DA PELE EM <span class="pink">POUCAS SEMANAS </span> E PAGUE SOMENTE NA ENTREGA
+</h1>
+
+<p>
+Diga adeus às manchas escuras nas axilas, virilha e rosto. 
+O Aurora Pink auxilia no clareamento da pele e ajuda a uniformizar o tom de forma progressiva e segura.
+Resultados podem variar conforme o tipo de pele e uso contínuo.
+</p>
+
+<div style="margin-top:15px;font-weight:700;color:#ff2f7d;">
+🚚 Últimas unidades disponíveis com pagamento somente na entrega!
+</div>
+
+<div style="margin-top:10px;font-size:14px;color:#666;">
+Fórmula desenvolvida com ativos clareadores usados por dermatologistas.
+</div>
+
+<div class="social-proof">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<div class="clients">+12.000 clientes satisfeitas</div>
+</div>
+<div style="margin-top:15px;display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid #ff2f7d;padding:8px 18px;border-radius:50px;font-size:14px;font-weight:700;color:#ff2f7d;">
+✔ APROVADO POR DERMATOLOGISTAS
+</div>
+<div class="buttons">
+<a href="https://app.coinzz.com.br/checkout/1-unidade-z4xws-0" class="btn">
+QUERO ELIMINAR MINHAS MANCHAS
+</a>
+</div>
+
+</div>
+
+<div class="hero-img">
+<img src="foto8.jpg.png" alt="Aurora Pink">
+</div>
+
+</section>
+
+<div class="price-box">
+<div class="old">De R$ 197,00</div>
+<div class="new">R$ 129,99</div>
+<div style="margin-top:10px;color:#ff2f7d;font-weight:700;">
+⚠ Estoque limitado para pagamento na entrega.
+</div>
+<a href="https://app.coinzz.com.br/checkout/1-unidade-z4xws-0" class="btn">
+GARANTIR AGORA
+</a>
+</div>
+
+<section class="section">
+<h2>Resultados Reais</h2>
+<div class="grid">
+<img src="foto9.jpg.png">
+<img src="foto1.jpg.png">
+<img src="foto3.jpg.jpg">
+<img src="foto4.jpg.jpg">
+</div>
+</section>
+<section class="resultados-reais">
+
+<div class="resultados-container">
+
+<h2>RESULTADOS REAIS – VEJA A TRANSFORMAÇÃO</h2>
+<p class="sub">Veja como o Aurora Pink transforma a pele em poucas semanas.</p>
+
+<div class="resultados-grid">
+
+<div class="antes-depois">
+<img src="foto2.jpg.jpg" alt="Antes e Depois">
+</div>
+
+<div class="depoimentos-box">
+
+<div class="depoimento-card">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>
+“Minhas axilas eram muito escuras e isso me deixava com muita vergonha.
+Em menos de um mês usando Aurora Pink, a diferença é gritante!”
+</p>
+<strong>— Beatriz, Rio de Janeiro</strong>
+</div>
+
+<div class="depoimento-card">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>
+“O melhor clareador que já usei. Funciona mesmo na virilha,
+sem irritar a pele. Vale cada centavo!”
+</p>
+<strong>— Carla, Salvador</strong>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+<section class="section">
+<!-- QUEM USOU, AMOU -->
+<section style="background:#fff;padding:80px 20px;text-align:center;">
+
+<h2 style="font-size:32px;font-weight:800;margin-bottom:10px;">
+QUEM USOU, AMOU
+</h2>
+
+<p style="color:#777;margin-bottom:40px;">
+Junte-se a milhares de mulheres que recuperaram sua autoestima.
+</p>
+
+<div style="display:flex;gap:30px;justify-content:center;flex-wrap:wrap;max-width:1100px;margin:auto;">
+
+<div style="background:#fff;padding:25px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.08);max-width:300px;text-align:left;">
+<div style="color:#ffb400;margin-bottom:10px;">⭐⭐⭐⭐⭐</div>
+<p>"Em 2 semanas minhas manchas clarearam muito. Amei que só paguei quando o motoboy chegou."</p>
+<strong>Juliana Santos</strong><br>
+<small>São Paulo, SP</small>
+</div>
+
+<div style="background:#fff;padding:25px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.08);max-width:300px;text-align:left;">
+<div style="color:#ffb400;margin-bottom:10px;">⭐⭐⭐⭐⭐</div>
+<p>"O Aurora Pink deixou minha pele super hidratada e uniforme. Atendimento nota 10!"</p>
+<strong>Mariana Costa</strong><br>
+<small>Rio de Janeiro, RJ</small>
+</div>
+
+<div style="background:#fff;padding:25px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.08);max-width:300px;text-align:left;">
+<div style="color:#ffb400;margin-bottom:10px;">⭐⭐⭐⭐⭐</div>
+<p>"Chegou rápido e o resultado é maravilhoso. Recomendo para todo mundo!"</p>
+<strong>Fernanda Oliveira</strong><br>
+<small>Belo Horizonte, MG</small>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- DÚVIDAS FREQUENTES -->
+<section style="background:#f6eef3;padding:80px 20px;text-align:center;">
+
+<h2 style="font-size:32px;font-weight:800;margin-bottom:40px;">
+DÚVIDAS FREQUENTES
+</h2>
+
+<div style="max-width:700px;margin:auto;text-align:left;">
+
+<div style="background:#fff;padding:20px;border-radius:12px;margin-bottom:15px;box-shadow:0 8px 20px rgba(0,0,0,0.05);">
+<strong>O pagamento é realmente só na entrega?</strong>
+<p>Sim! Você paga apenas quando receber o produto em mãos.</p>
+</div>
+
+<div style="background:#fff;padding:20px;border-radius:12px;margin-bottom:15px;box-shadow:0 8px 20px rgba(0,0,0,0.05);">
+<strong>Em quanto tempo vejo resultados?</strong>
+<p>Os primeiros resultados podem aparecer entre 2 a 4 semanas de uso contínuo. Os resultados podem variar de acordo com o tipo de pele.</p>
+</div>
+
+<div style="background:#fff;padding:20px;border-radius:12px;margin-bottom:15px;box-shadow:0 8px 20px rgba(0,0,0,0.05);">
+<strong>Serve para todos os tipos de pele?</strong>
+<p>Sim! Fórmula dermatologicamente testada para todos os tipos de pele.</p>
+</div>
+
+<div style="background:#fff;padding:20px;border-radius:12px;margin-bottom:15px;box-shadow:0 8px 20px rgba(0,0,0,0.05);">
+<strong>Qual o prazo de entrega?</strong>
+<p>De 2 a 7 dias úteis dependendo da sua região.</p>
+</div>
+
+</div>
+
+<div style="margin-top:40px;">
+<a href="https://app.coinzz.com.br/checkout/1-unidade-z4xws-0"
+style="display:inline-block;background:#ff2f7d;color:#fff;padding:18px 45px;border-radius:50px;font-weight:700;text-decoration:none;font-size:18px;box-shadow:0 15px 30px rgba(255,47,125,0.4);">
+COMPRAR AGORA — QUERO TIRAR MINHAS MANCHAS
+</a>
+</div>
+
+</section>
